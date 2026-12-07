@@ -1,0 +1,23 @@
+{
+  "mode": "5m",
+  "heartbeat_enabled": true,
+  "last_check_ts": 0,
+  "last_check_result": "Never checked yet",
+  "last_check_ok": null,
+  "total_checks": 0,
+  "consecutive_failures": 0,
+  "last_failure_warning_count": 0,
+  "last_heartbeat_ts": 0,
+  "last_update_id": 0,
+  "alerted_signatures": [],
+  "alert": {
+    "active": false,
+    "acknowledged": false,
+    "is_test": false,
+    "last_sent_ts": 0,
+    "message_text": "",
+    "halls": [],
+    "showtimes": [],
+    "booking_url": ""
+  }
+}
