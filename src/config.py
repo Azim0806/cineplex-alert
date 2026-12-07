@@ -6,6 +6,7 @@ import re
 from datetime import timedelta, timezone
 
 TARGET_URLS: tuple[str, ...] = (
+    "https://starcineplex.com/showtimes",
     "https://www.cineplexbd.com/show-time",
     "https://ticket.cineplexbd.com/",
     "https://www.starcineplex.com/",
