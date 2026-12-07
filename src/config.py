@@ -17,7 +17,7 @@ BRANCH_DISPLAY_NAME = "Star Cineplex — Bali Arcade, Chattogram"
 
 # Flexible movie title match across case and punctuation variations.
 MOVIE_REGEX = re.compile(
-    r"\bavengers\b[\s:\-–—'".,/]*\bdoomsday\b",
+    r"\bavengers\b[\s:\-–—'\".,/]*\bdoomsday\b",
     re.IGNORECASE,
 )
 
