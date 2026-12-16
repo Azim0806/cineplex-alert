@@ -1,13 +1,13 @@
 {
   "mode": "1m",
   "heartbeat_enabled": true,
-  "last_check_ts": 1797392694.724584,
+  "last_check_ts": 1797433145.2991555,
   "last_check_result": "Check failed on all URLs (Playwright: HTTP 403 | HTTP: HTTP 403)",
   "last_check_ok": false,
-  "total_checks": 62,
-  "consecutive_failures": 62,
-  "last_failure_warning_count": 60,
-  "last_heartbeat_ts": 1797392506.0413501,
+  "total_checks": 66,
+  "consecutive_failures": 66,
+  "last_failure_warning_count": 65,
+  "last_heartbeat_ts": 1797432955.1878154,
   "last_update_id": 879811865,
   "alerted_signatures": [],
   "alert": {
